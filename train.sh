@@ -22,7 +22,7 @@ BATCH_SIZE=256
 LR=1e-4
 EPOCHS=1400
 
-CKPT_DIR=./checkpoints_fmts
+CKPT_DIR="../ckpts_flowts_bs${BATCH_SIZE}_lr${LR}"
 
 EMA_DECAY=0.995
 
