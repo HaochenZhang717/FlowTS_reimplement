@@ -3,7 +3,7 @@
 # ==============================
 # GPU
 # ==============================
-export CUDA_VISIBLE_DEVICES=0
+export CUDA_VISIBLE_DEVICES=2
 export hucfg_attention_rope_use=1
 export hucfg_t_sampling="logitnorm"
 
