@@ -41,7 +41,7 @@ do
 
     TIME=$(date +"%Y%m%d_%H%M%S")
 
-    CKPT_DIR="../ckpts_flowts_bs${BATCH_SIZE}_lr${LR}"
+    CKPT_DIR="../ckpts_flowts/bs${BATCH_SIZE}_lr${LR}"
 
     echo "==============================================="
     echo "Running LR=$LR | BS=$BATCH_SIZE"
@@ -58,8 +58,7 @@ do
         --lr $LR \
         --epochs $EPOCHS \
         --ckpt_dir $CKPT_DIR \
-        --ema_decay $EMA_DECAY \
-    > $LOG_DIR/train_bs${BATCH_SIZE}_lr${LR}_$TIME.log 2>&1
+        --ema_decay $EMA_DECAY
 
   done
 done
